@@ -1,69 +1,128 @@
+ 
+# 👾 Leekesh Suryavanshi | Cybersecurity Enthusiast
+
 <div align="center">
 
-<img src="./banner.svg" alt="Leekesh Suryavanshi - Cybersecurity Portfolio Banner" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile;Ethical+Hacking+Enthusiast;Learning+Cybersecurity+%26+Linux;Exploring+the+World+of+Cyber+Security" alt="Typing SVG" />
 
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lee-s-02218b1a0)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Leekesh01)
+[![GitHub](https://img.shields.io/badge/GitHub-Leekesh01-181717?style=for-the-badge&logo=github)](https://github.com/Leekesh01)
 
 </div>
 
 ---
 
-### `$ whoami`
+## 🧑‍💻 About Me
 
-I am **Leekesh Suryavanshi**, an **Electrical & Electronics Engineering graduate (Branch Topper)** and **Cybersecurity & Ethical Hacking practitioner** focused on **Tier 1 SOC Operations**, **Junior VAPT**, and **Python Security Automation**.
+Hello! I'm **Leekesh Suryavanshi**, an aspiring Ethical Hacker and Cybersecurity Enthusiast.
 
-* 🛡️ **Defensive & Threat Triage:** Hands-on experience analyzing packet captures (`Wireshark`), investigating phishing headers (`SPF/DKIM/DMARC`), mapping attacker behaviors to **MITRE ATT&CK**, and triaging SIEM alerts.
-* 🎯 **Offensive & Recon Mindset:** Skilled in network enumeration (`Nmap`), web application vulnerability testing (`Burp Suite`, **OWASP Top 10**), and attack-surface discovery.
-* ⚙️ **Builder & Analyst Edge:** Developing Python security utilities while bringing **5+ years of technical research, web architecture auditing, and structured reporting** experience to produce clear, actionable incident documentation.
+- 🔐 Passionate about Cybersecurity and Ethical Hacking.
+- 🐧 Exploring Linux and command-line environments.
+- 🌐 Learning Networking and Web Security.
+- 🐍 Practicing Python for security automation.
+- 🛡️ Exploring security tools and vulnerability assessment.
+- 📚 Continuously learning and improving my technical skills.
 
----
-
-### 🛠️ Security Arsenal & Lab Stack
-
-| Domain | Core Tools, Technologies & Methodologies |
-| :--- | :--- |
-| **SOC & Blue Team** | `Wireshark` • `SIEM Fundamentals` • `Log & Incident Triage` • `IDS/IPS` • `Email Header Forensics` • `MITRE ATT&CK` |
-| **VAPT & Red Team** | `Nmap` • `Burp Suite` • `OWASP Top 10` • `Metasploit` • `Subdomain & Attack Surface Enumeration` |
-| **Systems & Network** | `Kali Linux` • `Ubuntu` • `Windows Server` • `Active Directory` • `VMware Workstation` • `TCP/IP & Subnetting` |
-| **Code & Automation** | `Python (Security Scripting)` • `C` • `HTML5 / CSS3` • `Git & GitHub` |
+**My Goal:** To develop strong cybersecurity skills and become a skilled cybersecurity professional.
 
 ---
 
-### 🚀 Flagship Security Tools & Lab Builds (In Progress)
+## ⚡ Technical Skills & Tools
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🎣 Automated Phishing URL & Email Analyzer</h4>
-      <p><b>Stack:</b> <code>Python</code> <code>Email/HTML Parsing</code> <code>Threat Intel</code></p>
-      <p>Inspects raw email headers (SPF, DKIM, DMARC), extracts embedded URLs, flags domain spoofing indicators, and accelerates Tier 1 SOC phishing triage.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌐 Subdomain Takeover & Attack Surface Mapper</h4>
-      <p><b>Stack:</b> <code>Python</code> <code>DNS Recon</code> <code>Nmap</code></p>
-      <p>Automates subdomain enumeration, fingerprints exposed services, and detects dangling DNS records vulnerable to subdomain takeover.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🍯 Honeypot & Real-Time Attack Dashboard</h4>
-      <p><b>Stack:</b> <code>Linux</code> <code>Python</code> <code>Network Telemetry</code></p>
-      <p>Low-interaction virtual lab honeypot capturing unauthorized SSH/HTTP probes, logging attacker IPs/payloads, and visualizing brute-force patterns.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🚨 Custom Network Intrusion Detection System (IDS)</h4>
-      <p><b>Stack:</b> <code>Python</code> <code>Packet Sniffing</code> <code>TCP/IP</code></p>
-      <p>Signature- and anomaly-based packet inspection engine built to detect port scans, SYN floods, and suspicious network anomalies.</p>
-    </td>
-  </tr>
-</table>
+### 💻 Programming & Operating Systems
+
+<p>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+### 🌐 Networking & Security
+
+<p>
+<img src="https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
+</p>
+
+---
+
+## 🎯 Currently Learning
+
+- Ethical Hacking Fundamentals
+- Linux Administration
+- Computer Networking
+- Web Application Security
+- Python Scripting
+- Vulnerability Assessment
+- OWASP Top 10
+
+---
+
+## 🚀 Projects & Practical Learning
+
+I'm building my cybersecurity knowledge through hands-on practice.
+
+| Project | Description |
+|---|---|
+| 🐧 Linux Learning Lab | Linux commands and administration |
+| 🐍 Python Security Scripts | Beginner-friendly security automation |
+| 🌐 Networking Lab | Networking concepts and packet analysis |
+| 🔍 Nmap Practice | Authorized network discovery in labs |
+| 🛡️ Web Security Lab | Learning web vulnerabilities in safe environments |
+
+*More projects coming soon!*
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Leekesh01&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" alt="GitHub Stats"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leekesh01&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" alt="Top Languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Leekesh01&theme=chartreuse-dark&hide_border=true&background=0D1117" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 💡 My Philosophy
+
+```bash
+$ whoami
+Leekesh Suryavanshi
+
+$ cat mission.txt
+Learn continuously.
+Think like a defender.
+Understand vulnerabilities.
+Build secure systems.
+
+$ echo "Never stop learning!"
+Never stop learning!
+```
+
+---
+
+## 🤝 Connect With Me
+
+- 🐙 GitHub: [@Leekesh01](https://github.com/Leekesh01)
 
 ---
 
 <div align="center">
 
-**🤗HAPPY HACKING🤗**
+### 🔐 THINK SECURITY. LEARN ETHICALLY. BUILD RESPONSIBLY.
+
+**"Every expert was once a beginner."**
+
+⭐ Thanks for visiting my profile!
 
 </div>
