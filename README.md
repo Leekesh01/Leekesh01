@@ -159,6 +159,7 @@ Never stop learning!
 ## 🤝 Connect With Me
 
 - 🐙 GitHub: [@Leekesh01](https://github.com/Leekesh01)
+- 🔗 Linkedin: [@Leekesh Suryavanshi](https://linkedin.com/in/leekesh-suryavanshi)
 
 ---
 
