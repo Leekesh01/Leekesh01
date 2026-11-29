@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="./banner.svg" alt="Leekesh Suryavanshi - Cybersecurity Portfolio Banner" width="100%" />
-
+<br>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lee-s-02218b1a0)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Leekesh01)
 
