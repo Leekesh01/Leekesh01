@@ -1,5 +1,4 @@
- 
-# 👾 Leekesh Suryavanshi | Cybersecurity Enthusiast
+<h1 align="center">👋 Hi, I'm Leekesh Suryavanshi</h1>
 
 <div align="center">
 
@@ -32,19 +31,67 @@ Hello! I'm **Leekesh Suryavanshi**, an aspiring Ethical Hacker and Cybersecurity
 
 ### 💻 Programming & Operating Systems
 
-<p>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
 
-### 🌐 Networking & Security
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Red_Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+</p>
 
-<p>
-<img src="https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
+### 🌐 Networking, Security & SOC Tools
+
+🔍 Network Reconnaissance & Scanning
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=linux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Shodan-FF0000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Subfinder-00A98F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/theHarvester-222222?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Gobuster-333333?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Netcat-008080?style=for-the-badge"/>
+</p>
+
+🛡️ SIEM, SOC & Threat Intelligence
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wazuh-1679A7?style=for-the-badge&logo=wazuh&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge"/>
+</p>
+
+🌐 Web Application Security
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLmap-CC0000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Nessus-00A3E0?style=for-the-badge"/>
+</p>
+
+🔐 Penetration Testing & Password Auditing
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/John_the_Ripper-333333?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Hydra-444444?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Aircrack--ng-006699?style=for-the-badge"/>
+</p>
+
+📡 Network Analysis & Monitoring
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+</p>
+
+📋 Security Operations & Project Management
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
 </p>
 
 ---
@@ -61,17 +108,14 @@ Hello! I'm **Leekesh Suryavanshi**, an aspiring Ethical Hacker and Cybersecurity
 
 ---
 
-## 🚀 Projects & Practical Learning
+## 🚀 Projects & Practical Learning (In Progress)
 
-I'm building my cybersecurity knowledge through hands-on practice.
-
-| Project | Description |
-|---|---|
-| 🐧 Linux Learning Lab | Linux commands and administration |
-| 🐍 Python Security Scripts | Beginner-friendly security automation |
-| 🌐 Networking Lab | Networking concepts and packet analysis |
-| 🔍 Nmap Practice | Authorized network discovery in labs |
-| 🛡️ Web Security Lab | Learning web vulnerabilities in safe environments |
+| **Project** | **Description** | **Technologies** |
+|---|---|---|
+| Automated Phishing URL & Email Analyzer | Analyzes SPF/DKIM/DMARC records, extracts embedded URLs, detects domain spoofing patterns, and flags malicious indicators for Tier 1 SOC triage. | Python, HTML, Email Header Parsing |
+| Subdomain Takeover & Attack Surface Mapper | Automates subdomain enumeration, fingerprints exposed web services, and identifies potentially vulnerable dangling DNS records. | Python, DNS Enumeration, Nmap |
+| Honeypot with Real-Time Attack Visualization Dashboard | Deploys a low-interaction honeypot in a virtual lab to capture SSH/HTTP connection attempts, log attacker activity, and visualize brute-force trends. | Linux, Python, Networking |
+| Custom Network Intrusion Detection System (IDS) | Develops signature- and anomaly-based packet inspection to detect port scans, SYN floods, and suspicious network traffic patterns. | Python, Packet Sniffing, TCP/IP |
 
 *More projects coming soon!*
 
