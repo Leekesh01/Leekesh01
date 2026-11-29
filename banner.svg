@@ -1,0 +1,81 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="150" x2="1200" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#051330" />
+      <stop offset="55%" stop-color="#092356" />
+      <stop offset="100%" stop-color="#0C2E70" />
+    </linearGradient>
+
+    <radialGradient id="centerGlow" cx="600" cy="145" r="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#051330" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="gridFade" x1="780" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.7" />
+    </linearGradient>
+    <mask id="gridMask">
+      <rect x="780" y="0" width="420" height="300" fill="url(#gridFade)" />
+    </mask>
+
+    <pattern id="gridPattern" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#2563EB" stroke-width="1" stroke-opacity="0.45" />
+    </pattern>
+
+    <linearGradient id="radarSweep" x1="1085" y1="85" x2="1195" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.06" />
+    </linearGradient>
+
+    <linearGradient id="cyanBar" x1="534" y1="158" x2="666" y2="158" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#020817" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bgGrad)" />
+  <rect width="1200" height="300" fill="url(#centerGlow)" />
+  <rect x="780" y="0" width="420" height="300" fill="url(#gridPattern)" mask="url(#gridMask)" />
+
+  <g transform="translate(1195, 150)">
+    <path d="M 0 0 L -88 -88 A 124 124 0 0 0 -124 0 Z" fill="url(#radarSweep)" />
+    <circle cx="0" cy="0" r="34" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2" />
+    <circle cx="0" cy="0" r="64" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.2" />
+    <circle cx="0" cy="0" r="94" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.2" />
+    <circle cx="0" cy="0" r="124" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="142" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.3" />
+    <line x1="-155" y1="0" x2="10" y2="0" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1" />
+    <line x1="0" y1="-155" x2="0" y2="155" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1" />
+    <circle cx="-102" cy="-100" r="4.5" fill="#38BDF8" />
+    <circle cx="-124" cy="0" r="4.5" fill="#38BDF8" />
+    <circle cx="-102" cy="100" r="4.5" fill="#38BDF8" />
+    <circle cx="-20" cy="140" r="4.5" fill="#38BDF8" />
+    <circle cx="-20" cy="-140" r="4.5" fill="#38BDF8" />
+  </g>
+
+  <rect x="27" y="23" width="310" height="36" rx="18" fill="#041028" fill-opacity="0.88" stroke="#132D5E" stroke-width="1" />
+  <text x="45" y="46" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="500">
+    root@leekesh:<tspan fill="#3B82F6">~/sec-ops</tspan>#
+  </text>
+  <rect x="292" y="31" width="11" height="20" fill="#E2E8F0" />
+
+  <text x="600" y="134" text-anchor="middle" fill="#FFFFFF" filter="url(#textShadow)" font-family="Impact, Haettenschweiler, &#39;Arial Narrow Bold&#39;, &#39;Roboto Condensed&#39;, sans-serif" font-size="62" font-weight="800" letter-spacing="1.8">
+    LEEKESH SURYAVANSHI
+  </text>
+
+  <polygon points="537,154 667,154 662,165 532,165" fill="url(#cyanBar)" />
+
+  <text x="600" y="203" text-anchor="middle" fill="#2997E8" filter="url(#textShadow)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="21" font-weight="700" letter-spacing="0.2">
+    SOC Analyst (Tier 1) | Junior VAPT | Python Security Automation
+  </text>
+
+  <text x="600" y="241" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400">
+    Packet Analysis • Threat Triage • Web &amp; Attack Surface Recon • Security Tooling
+  </text>
+</svg>
