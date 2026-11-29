@@ -7,6 +7,7 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Leekesh01-181717?style=for-the-badge&logo=github)](https://github.com/Leekesh01)
+[![Linkedin](https://img.shields.io/badge/Linkedin-Leekesh-181717?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/leekesh-cybersecurity)
 
 </div>
 
